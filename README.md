@@ -1,6 +1,6 @@
 # Logan Hutcheson
 
-I'm a software engineer at Cisco interested in embedded systems, Linux, and networking.
+Software engineer · Embedded systems, Linux, and networking.
 
 [website](https://loganhutcheson.com) · [email](mailto:loganchutcheson@gmail.com)
 
