@@ -1,13 +1,15 @@
-# logan hutcheson
+# Logan Hutcheson
 
-embedded systems, Linux, and networking. software engineer at Cisco.
+I'm a software engineer at Cisco interested in embedded systems, Linux, and networking.
 
 [website](https://loganhutcheson.com) · [email](mailto:loganchutcheson@gmail.com)
 
-- [bloxstyle](https://github.com/loganhutcheson/bloxstyle) — custom SD 1.5 LoRA, Qwen/ComfyUI on Modal, and 4-step FLUX.2 Roblox UV editor
-- [jetson lab](https://github.com/loganhutcheson/jetson-lab) — Jetson Orin Nano hardware, CSI cameras, sensors, and Linux projects
-- [distributed systems](https://github.com/loganhutcheson/distributed-systems) — Go labs in RPC, MapReduce, and Raft
-- [hackerrank orchestrate](https://github.com/loganhutcheson/hackerrank-orchestrate-october26) — agentic auditing, account-linking, and evaluation harness
+## Selected projects
+
+- [Jetson Lab](https://github.com/loganhutcheson/jetson-lab) — I built an [OLED clock](https://github.com/loganhutcheson/jetson-lab/tree/main/projects/panini-clock) that starts at boot on a Jetson Orin Nano.
+- [Distributed systems in Go](https://github.com/loganhutcheson/distributed-systems) — A key-value server, MapReduce scheduler, and [Raft implementation](https://github.com/loganhutcheson/distributed-systems/tree/main/raft) with persistent state and snapshots.
+- [Bloxstyle](https://github.com/loganhutcheson/bloxstyle) — I built three versions of a tool for generating and editing Roblox clothing. [See the designs and how the models evolved](https://loganhutcheson.com/2026/09/12/roblox-clothing-generator.html).
+- [HackerRank Orchestrate](https://github.com/loganhutcheson/hackerrank-orchestrate-october26) — A local audit tool that finds data left behind after deletion requests and suggests what to remove.
 
 <img src="dragon/dragon.gif" width="256" alt="A flying dragon breathing blue fire" />
 
