@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: loganhutcheson/git-koi@cec575f20a5c776b5dfb87264bfe4a5ee319fe54
+      - uses: loganhutcheson/git-koi@22b1e701bad7e186b83b81e26a59ee108ae25a51
         with:
           output-dir: dragon
       - name: Commit dragon if changed
